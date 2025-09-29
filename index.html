@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blind 75 Practice - Spaced Repetition</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Blind 75 Practice</h1>
+            <p class="subtitle">Master coding interview problems with spaced repetition</p>
+        </header>
+
+        <div class="progress-section">
+            <div class="progress-header">
+                <h2>Your Progress</h2>
+                <div class="progress-actions">
+                    <span class="progress-text" id="progressText">0/75 mastered</span>
+                    <button id="resetBtn" class="reset-btn">Reset Progress</button>
+                </div>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="progress-stats">
+                <div class="stat">
+                    <span class="stat-number" id="masteredCount">0</span>
+                    <span class="stat-label">Mastered</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" id="goodCount">0</span>
+                    <span class="stat-label">Good</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" id="neutralCount">0</span>
+                    <span class="stat-label">Neutral</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" id="badCount">0</span>
+                    <span class="stat-label">Needs Work</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="practice-section">
+                <h2>Ready to Practice?</h2>
+                <button id="randomBtn" class="practice-btn">
+                    <span class="btn-text">Get Random Problem</span>
+                    <span class="btn-icon">🎯</span>
+                </button>
+            </div>
+
+            <div class="schedule-section">
+                <h3>Review Schedule</h3>
+                <div class="schedule-list" id="scheduleList">
+                    <p class="no-schedule">No problems scheduled yet. Start practicing!</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="difficulty-modal" id="difficultyModal">
+            <div class="modal-content">
+                <h3>How did you find this problem?</h3>
+                <p class="modal-description">Your feedback helps us schedule the next review time.</p>
+                <div class="difficulty-options">
+                    <button class="difficulty-btn bad" data-status="bad">
+                        <span class="difficulty-icon">😰</span>
+                        <span class="difficulty-label">Struggled</span>
+                        <span class="difficulty-schedule">Review daily</span>
+                    </button>
+                    <button class="difficulty-btn neutral" data-status="neutral">
+                        <span class="difficulty-icon">😐</span>
+                        <span class="difficulty-label">Neutral</span>
+                        <span class="difficulty-schedule">Review weekly</span>
+                    </button>
+                    <button class="difficulty-btn good" data-status="good">
+                        <span class="difficulty-icon">😊</span>
+                        <span class="difficulty-label">Good</span>
+                        <span class="difficulty-schedule">Review bi-weekly</span>
+                    </button>
+                    <button class="difficulty-btn mastered" data-status="mastered">
+                        <span class="difficulty-icon">🎉</span>
+                        <span class="difficulty-label">Mastered</span>
+                        <span class="difficulty-schedule">Review monthly</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
